@@ -1,186 +1,146 @@
 <!DOCTYPE HTML>
 <html lang="en">
-  <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<head>
+  <meta charset="UTF-8">
+  <title>Minjae Kim</title>
+  <meta name="author" content="Minjae Kim">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="stylesheet.css">
+</head>
 
-    <title>Minjae Kim</title>
+<body>
+  <main class="page">
+    <p class="name">Minjae Kim</p>
+    <p class="intro-email"><b>Email:</b> joy4mj123 [at] gmail [dot] com</p>
 
-    <meta name="author" content="Jaeho Lee">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" type="text/css" href="stylesheet.css">
-    
-  </head>
+    <div class="intro">
+      <div class="bio">
+        <p>
+          I'm currently working as a research intern at the
+          <a href="https://sites.google.com/view/robin-dgist/">ROBIN Lab</a>.
+        </p>
+        <p>
+          I believe <b>generalist robots</b> are the ultimate goal of robotics research.
+          Since continuous real-world interaction is costly and risky, my research focuses on
+          <b>leveraging limited, static datasets</b> to learn broad capabilities.
+          I am particularly interested in <b>Offline Reinforcement Learning (Offline RL)</b> as a key approach to achieve this vision.
+        </p>
+        <p class="links">
+          <a href="mailto:joy4mj123@gmail.com">Email</a> &nbsp;|&nbsp;
+          <!-- <a href="data/CV.pdf">CV</a> &nbsp;|&nbsp; -->
+          <a href="https://github.com/mjkim001130">Github</a>
+        </p>
+      </div>
+      <div class="photo">
+        <a href="images/mjkim.jpg"><img class="profile-photo" alt="profile photo" src="images/mjkim.jpg"></a>
+      </div>
+    </div>
 
-  <body>
-    <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-      <tr style="padding:0px">
-        <td style="padding:0px">
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr style="padding:0px">
-              <td style="padding:2.5%;width:63%;vertical-align:middle">
-                <p class="name" style="text-align: center;">
-                  Minjae Kim
-                </p>
-                <p>
-                I'm currently working as a research intern at the
-                <a href="https://sites.google.com/view/robin-dgist/">ROBIN Lab</a>.
-                </p>
-                
-                </p>
-                <p>
-                I believe <b>generalist robots</b> are the ultimate goal of robotics research.
-                Since continuous real-world interaction is costly and risky, my research focuses on
-                <b>leveraging limited, static datasets</b> to learn broad capabilities.
-                I am particularly interested in <b>Offline Reinforcement Learning (Offline RL)</b> as a key approach to achieve this vision.
-              </p>
-                <p style="text-align:center">
-                  <a href="mailto:joy4mj123@gmail.com">Email</a> &nbsp;/&nbsp;
-                  <!---<a href="data/CV.pdf">CV</a> &nbsp;/&nbsp;--->
-                  <a href="https://github.com/mjkim001130">Github</a>
-                </p>
-              </td>
-              <td style="padding:2.5%;width:40%;max-width:40%">
-                <a href="images/mjkim.jpg"><img style="width:100%;max-width:100%;object-fit: cover; border-radius: 50%;" alt="profile photo" src="images/mjkim.jpg" class="hoverZoomLink"></a>
-              </td>
-            </tr>
-	  </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-              <tr>
-              <td style="padding:20px;width:100%;vertical-align:middle">
-		<h2>Research Interests</h2>
-                <p>
-                  I'm interested in robot learning, offline RL, and dexterous manipulation.
-                </p>
-              </td>
-            </tr>
-            <td style="padding: 20px; width: 100%;vertical-align: middle;">
-              <h2>Publications and preprints</h2>
-              <p style="margin-bottom: 20px;">Papers sorted by recency. Representative papers are <span class="highlight">highlighted</span>.</p>
+    <section>
+      <h2>Research</h2>
+      <p>
+        I'm interested in robot learning, offline RL, and dexterous manipulation.
+        Representative papers are <span class="highlight">highlighted</span>.
+      </p>
+    </section>
 
-              <!-- Publication: BARS-RL -->
-              <div class="publication highlighted">
-                <div class="pub-image">
-                  <video src="images/bars-rl-airfryer.mp4" poster="images/poster-bars-rl.png" autoplay loop muted playsinline></video>
-                </div>
-                <div class="pub-content">
-                  <a href="data/bars-rl.pdf" class="pub-title">BARS-RL: Bimanual Articulated-object Manipulation under Resistance with Stabilization</a>
-                  <div class="pub-authors"><strong>Minjae Kim</strong>*, Junhyeok Lee*, John Prada, Junhan Jeong, Chanmi Park, and Yongseok Lee</div>
-                  <div class="pub-venue">International Conference on Learning Representations (<a href="https://iclr.cc/">ICLR</a>), 2027</div>
-                  <div class="pub-links">
-                    <a href="data/bars-rl.pdf">pdf</a>
-                  </div>
-                </div>
-              </div>
+    <div class="papers">
+      <!-- BARS-RL -->
+      <div class="paper-row highlighted">
+        <div class="paper-media">
+          <video src="images/bars-rl-airfryer.mp4" poster="images/poster-bars-rl.png" autoplay loop muted playsinline></video>
+        </div>
+        <div class="paper-details">
+          <a href="https://mjkim001130.github.io/barsrl/" class="papertitle">BARS-RL: Bimanual Articulated-object Manipulation under Resistance with Stabilization</a>
+          <div class="authors"><strong>Minjae Kim*</strong>, Junhyeok Lee*, John Prada, Junhan Jeong, Chanmi Park, Yongseok Lee</div>
+          <div class="venue">International Conference on Learning Representations (<a href="https://iclr.cc/">ICLR</a>), 2027</div>
+          <div class="paper-links">
+            <a href="https://mjkim001130.github.io/barsrl/">Website</a> |
+            <a href="data/bars-rl.pdf">Paper</a>
+          </div>
+        </div>
+      </div>
 
-              <!-- Publication: OHOB (hidden) -->
-              <!-- <div class="publication">
-                <div class="pub-image">
-                  <img src="images/OHOB.gif" alt="OHOB">
-                </div>
-                <div class="pub-content">
-                  <a href="data/ISIS_2025_OHOB.pdf" class="pub-title">Solving the One-Hole One-Ball Patience Cube Task using Model-based Reinforcement Learning</a>
-                  <div class="pub-authors"><strong>Minjae Kim</strong>, Han Ul Yoon</div>
-                  <div class="pub-venue">International Symposium on Advanced Intelligent Systems (<a href="https://isis-kiis.org/">ISIS</a>), 2025 <span style="color: red; font-style: normal; font-weight: bold;">(Best Paper Award)</span></div>
-                  <div class="pub-links">
-                    <a href="data/ISIS_2025_OHOB.pdf">pdf</a>
-                  </div>
-                </div>
-              </div> -->
-              <br>
-              <h2>Projects</h2>
+      <!-- OHOB (hidden)
+      <div class="paper-row">
+        <div class="paper-media"><img src="images/OHOB.gif" alt="OHOB"></div>
+        <div class="paper-details">
+          <a href="data/ISIS_2025_OHOB.pdf" class="papertitle">Solving the One-Hole One-Ball Patience Cube Task using Model-based Reinforcement Learning</a>
+          <div class="authors"><strong>Minjae Kim</strong>, Han Ul Yoon</div>
+          <div class="venue">International Symposium on Advanced Intelligent Systems (<a href="https://isis-kiis.org/">ISIS</a>), 2025 <span class="award">(Best Paper Award)</span></div>
+          <div class="paper-links"><a href="data/ISIS_2025_OHOB.pdf">Paper</a></div>
+        </div>
+      </div>
+      -->
+    </div>
 
-              <!-- Project 0: CRAFT -->
-              <div class="publication">
-                <div class="pub-image">
-                  <video src="images/human.mp4" autoplay loop muted playsinline></video>
-                </div>
-                <div class="pub-content">
-                  <a href="data/CRAFT_report.pdf" class="pub-title">CRAFT: Contact-Rich Affordance via Mechanoreceptor-inspired Framework for Tactile Manipulation</a>
-                  <div class="pub-authors"><strong>Minjae Kim</strong> and Hojin Jung</div>
-                  <div class="pub-links">
-                    <a href="data/CRAFT_report.pdf">pdf</a>
-                  </div>
-                </div>
-              </div>
+    <section>
+      <h2>Projects</h2>
+    </section>
 
-              <!-- Project 1: Feel2Grasp -->
-              <div class="publication">
-                <div class="pub-image">
-                  <img src="images/F2G.png" alt="Feel2Grasp">
-                </div>
-                <div class="pub-content">
-                  <a href="https://mjkim001130.github.io/Feel2Grasp/" class="pub-title">Feel2Grasp: Tactile‑Conditioned Offline RL for Re‑grasping</a>
-                  <div class="pub-authors"><strong>Minjae Kim</strong>, Kyoungin Baik and Juhyung Kim</div>
-                  <div class="pub-links">
-                    <a href="https://mjkim001130.github.io/Feel2Grasp/">project page</a>
-                  </div>
-                </div>
-              </div>
+    <div class="papers">
+      <div class="paper-row">
+        <div class="paper-media">
+          <video src="images/human.mp4" autoplay loop muted playsinline></video>
+        </div>
+        <div class="paper-details">
+          <a href="data/CRAFT_report.pdf" class="papertitle">CRAFT: Contact-Rich Affordance via Mechanoreceptor-inspired Framework for Tactile Manipulation</a>
+          <div class="authors"><strong>Minjae Kim</strong>, Hojin Jung</div>
+          <div class="paper-links"><a href="data/CRAFT_report.pdf">Paper</a></div>
+        </div>
+      </div>
 
-              <!-- Project 2: Passive Dynamic Walker -->
-              <div class="publication">
-                <div class="pub-image">
-                  <img src="images/passive_teaser.gif" alt="Passive Dynamic Walker">
-                </div>
-                <div class="pub-content">
-                  <a href="https://mjkim001130.github.io/Passive-Dynamic-Walker/" class="pub-title">Passive Dynamic Walker</a>
-                  <div class="pub-authors"><strong>Minjae Kim</strong></div>
-                  <div class="pub-links">
-                    <a href="https://mjkim001130.github.io/Passive-Dynamic-Walker/">project page</a>
-                    <span>/</span>
-                    <a href="data/Passive_Dynamic_Walker.pdf">pdf</a>
-                  </div>
-                </div>
-              </div>
+      <div class="paper-row">
+        <div class="paper-media"><img src="images/F2G.png" alt="Feel2Grasp"></div>
+        <div class="paper-details">
+          <a href="https://mjkim001130.github.io/Feel2Grasp/" class="papertitle">Feel2Grasp: Tactile‑Conditioned Offline RL for Re‑grasping</a>
+          <div class="authors"><strong>Minjae Kim</strong>, Kyoungin Baik, Juhyung Kim</div>
+          <div class="paper-links"><a href="https://mjkim001130.github.io/Feel2Grasp/">Website</a></div>
+        </div>
+      </div>
 
-              <!-- Project 3: PICABOT -->
-              <!-- <div class="publication">
-                <div class="pub-image">
-                  <img src="images/PICABOT.gif" alt="PICABOT">
-                </div>
-                <div class="pub-content">
-                  <a href="https://with-robot.github.io/with-robot-3rd/" class="pub-title">PICABOT (PICk and place, Autonomous driving, Bot)</a>
-                  <div class="pub-authors"><strong>Minjae Kim</strong>, ChungChun Hyun, SuHo Jang, Daehee Kim, DongHoon Oh, Jiwon Choi</div>
-                  <div class="pub-links">
-                    <a href="https://with-robot.github.io/with-robot-3rd/">project page</a>
-                    <span>/</span>
-                    <a href="https://www.youtube.com/watch?v=E3F3agnZTdw">video</a>
-                  </div>
-                </div>
-              </div> -->
+      <div class="paper-row">
+        <div class="paper-media"><img src="images/passive_teaser.gif" alt="Passive Dynamic Walker"></div>
+        <div class="paper-details">
+          <a href="https://mjkim001130.github.io/Passive-Dynamic-Walker/" class="papertitle">Passive Dynamic Walker</a>
+          <div class="authors"><strong>Minjae Kim</strong></div>
+          <div class="paper-links">
+            <a href="https://mjkim001130.github.io/Passive-Dynamic-Walker/">Website</a> |
+            <a href="data/Passive_Dynamic_Walker.pdf">Paper</a>
+          </div>
+        </div>
+      </div>
 
-              <!-- Project 4: Probabilistic Inference -->
-              <div class="publication">
-                <div class="pub-image">
-                  <img src="images/road_classifier.gif" alt="Road Classifier">
-                </div>
-                <div class="pub-content">
-                  <a href="https://mjkim001130.github.io/Machine-Learning/" class="pub-title">Probabilistic Inference in Autonomous Driving</a>
-                  <div class="pub-authors"><strong>Minjae Kim</strong></div>
-                  <div class="pub-links">
-                    <a href="https://mjkim001130.github.io/Machine-Learning/">project page</a>
-                    <span>/</span>
-                    <a href="https://www.youtube.com/watch?v=0p1xX5P35I8">video</a>
-                  </div>
-                </div>
-              </div>
+      <!-- PICABOT (hidden)
+      <div class="paper-row">
+        <div class="paper-media"><img src="images/PICABOT.gif" alt="PICABOT"></div>
+        <div class="paper-details">
+          <a href="https://with-robot.github.io/with-robot-3rd/" class="papertitle">PICABOT (PICk and place, Autonomous driving, Bot)</a>
+          <div class="authors"><strong>Minjae Kim</strong>, ChungChun Hyun, SuHo Jang, Daehee Kim, DongHoon Oh, Jiwon Choi</div>
+          <div class="paper-links">
+            <a href="https://with-robot.github.io/with-robot-3rd/">Website</a> |
+            <a href="https://www.youtube.com/watch?v=E3F3agnZTdw">Video</a>
+          </div>
+        </div>
+      </div>
+      -->
 
-            </td>
-          </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>      
-	        <br>
-                <p style="text-align:right;font-size:small;">
-                  Website template from <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron</a>.
-                </p>
-              </td>
-            </tr>
-          </tbody></table>
-        </td>
-      </tr>
-    </tbody></table>
-  </body>
+      <div class="paper-row">
+        <div class="paper-media"><img src="images/road_classifier.gif" alt="Road Classifier"></div>
+        <div class="paper-details">
+          <a href="https://mjkim001130.github.io/Machine-Learning/" class="papertitle">Probabilistic Inference in Autonomous Driving</a>
+          <div class="authors"><strong>Minjae Kim</strong></div>
+          <div class="paper-links">
+            <a href="https://mjkim001130.github.io/Machine-Learning/">Website</a> |
+            <a href="https://www.youtube.com/watch?v=0p1xX5P35I8">Video</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p class="footer">Website template from <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron</a>.</p>
+  </main>
+</body>
 </html>
-
-
-
- 
