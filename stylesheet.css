@@ -814,20 +814,3 @@ span.highlight {
   text-align: left;
   overflow-wrap: anywhere;
 }
-
-.paper a.coming-soon {
-  color: #8a97a8;
-  cursor: default;
-}
-
-.paper a.coming-soon::before {
-  font-family: "Font Awesome 6 Brands";
-  font-weight: 400;
-  content: "\f09b";
-  color: #8a97a8;
-}
-
-.paper a.coming-soon:hover {
-  background: #ffffff;
-  border-color: #d1d5db;
-}
